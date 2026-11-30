@@ -7,13 +7,13 @@ import { DerivacionDialog } from "@/components/alertas/DerivacionDialog";
 
 const typeConfig: Record<AlertType, { label: string; color: string; bg: string; icon: JSX.Element }> = {
   RIESGO_ALTO: {
-    label: "Riesgo alto",
+    label: "Adherencia baja",
     color: "#dc2626",
     bg: "#fef2f2",
     icon: <AlertCircle size={16} color="#dc2626" />,
   },
   RIESGO_MEDIO: {
-    label: "Riesgo medio",
+    label: "Adherencia media",
     color: "#d97706",
     bg: "#fffbeb",
     icon: <AlertTriangle size={16} color="#d97706" />,

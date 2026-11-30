@@ -21,21 +21,21 @@ const COLUMNS: {
 }[] = [
   {
     level: "ROJO",
-    title: "Rojo",
+    title: "Adherencia baja",
     emoji: "🔴",
     description: "Cumplimiento < 50%",
     accent: "border-risk-red/40",
   },
   {
     level: "AMARILLO",
-    title: "Amarillo",
+    title: "Adherencia media",
     emoji: "🟡",
     description: "Cumplimiento 50% – 79%",
     accent: "border-risk-yellow/40",
   },
   {
     level: "VERDE",
-    title: "Verde",
+    title: "Adherencia alta",
     emoji: "🟢",
     description: "Cumplimiento ≥ 80%",
     accent: "border-risk-green/40",
@@ -82,9 +82,9 @@ export default function RiskLevelPanelPage() {
             <ShieldAlert className="h-6 w-6" />
           </div>
           <div>
-            <h1 className="text-2xl font-semibold tracking-tight">Panel de Riesgo</h1>
+            <h1 className="text-2xl font-semibold tracking-tight">Panel de Adherencia</h1>
             <p className="text-sm text-muted-foreground">
-              Visualiza a tus estudiantes agrupados por nivel de riesgo.
+              Visualiza a tus estudiantes agrupados por nivel de adherencia.
             </p>
           </div>
         </div>
@@ -105,7 +105,7 @@ export default function RiskLevelPanelPage() {
       {isError ? (
         <Card>
           <CardContent className="py-8 text-center text-sm text-muted-foreground">
-            No fue posible cargar el panel de riesgo. Intenta nuevamente.
+            No fue posible cargar el panel de adherencia. Intenta nuevamente.
           </CardContent>
         </Card>
       ) : (
