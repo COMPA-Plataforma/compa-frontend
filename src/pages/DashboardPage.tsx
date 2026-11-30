@@ -118,7 +118,7 @@ export default function DashboardPage() {
           onClick={() => navigate("/estudiantes")}
         />
         <StatCard
-          label="Riesgo alto"
+          label="Adherencia Baja"
           value={rojos.length}
           icon={<AlertTriangle className="h-5 w-5 text-red-500" />}
           colorClass="text-red-500"
@@ -126,7 +126,7 @@ export default function DashboardPage() {
           onClick={() => navigate("/risk-level")}
         />
         <StatCard
-          label="Riesgo medio"
+          label="Aherencia Media"
           value={amarillos.length}
           icon={<AlertTriangle className="h-5 w-5 text-yellow-500" />}
           colorClass="text-yellow-500"
@@ -134,7 +134,7 @@ export default function DashboardPage() {
           onClick={() => navigate("/risk-level")}
         />
         <StatCard
-          label="Riesgo bajo"
+          label="Adherencia Alta"
           value={verdes.length}
           icon={<CheckCircle className="h-5 w-5 text-green-500" />}
           colorClass="text-green-500"
@@ -171,7 +171,7 @@ export default function DashboardPage() {
           <CardHeader className="flex flex-row items-center justify-between pb-3">
             <CardTitle className="flex items-center gap-2 text-base">
               <ShieldAlert className="h-4 w-4 text-red-500" />
-              Estudiantes en riesgo alto
+              Estudiantes con adherencia baja
             </CardTitle>
             <Button variant="ghost" size="sm" onClick={() => navigate("/risk-level")} className="gap-1 text-xs">
               Ver todos <ArrowRight className="h-3 w-3" />
@@ -188,7 +188,7 @@ export default function DashboardPage() {
               <div className="flex flex-col items-center justify-center py-8 text-center">
                 <CheckCircle className="mb-2 h-8 w-8 text-green-400" />
                 <p className="text-sm font-medium text-muted-foreground">
-                  Ningún estudiante en riesgo alto
+                  Ningún estudiante con adherencia baja
                 </p>
               </div>
             ) : (
@@ -217,7 +217,7 @@ export default function DashboardPage() {
                 ))}
                 {rojos.length > 5 && (
                   <p className="pt-1 text-center text-xs text-muted-foreground">
-                    +{rojos.length - 5} más en el panel de riesgo
+                    +{rojos.length - 5} más en el panel de adherencia
                   </p>
                 )}
               </div>

@@ -23,7 +23,7 @@ const navItems = [
   { title: "Dashboard", url: "/dashboard", icon: LayoutDashboard },
   { title: "Estudiantes", url: "/estudiantes", icon: Users },
   { title: "Estudiantes Inactivos", url: "/estudiantes/inactive", icon: UserX },
-  { title: "Panel de Riesgo", url: "/risk-level", icon: ShieldAlert },
+  { title: "Panel de Adherencia", url: "/risk-level", icon: ShieldAlert },
   { title: "Alertas", url: "/alerts", icon: Bell },
   { title: "Derivaciones", url: "/derivaciones", icon: Route },
 ];

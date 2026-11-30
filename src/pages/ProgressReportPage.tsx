@@ -180,7 +180,7 @@ export default function ProgressReportPage(props: Props = {}) {
             <p style={{ margin: 0, fontSize: "1.25rem", fontWeight: 600 }}>{report.estudianteFullName}</p>
           </div>
           <div style={{ textAlign: "right" }}>
-            <p style={{ margin: "0 0 0.2rem", fontSize: "0.75rem", color: "hsl(199, 40%, 70%)", textTransform: "uppercase", letterSpacing: "0.08em" }}>Veces en riesgo alto</p>
+            <p style={{ margin: "0 0 0.2rem", fontSize: "0.75rem", color: "hsl(199, 40%, 70%)", textTransform: "uppercase", letterSpacing: "0.08em" }}>Veces con adherencia baja</p>
             <p style={{ margin: 0, fontSize: "1.5rem", fontWeight: 700, color: report.highRiskCount > 0 ? "#fca5a5" : "#86efac" }}>{report.highRiskCount}</p>
           </div>
         </div>

@@ -55,13 +55,13 @@ export function RiskLevelSection({ estudianteId }: Props) {
   const evaluate = useMutation({
     mutationFn: () => riskLevelService.evaluate(estudianteId),
     onSuccess: (data) => {
-      toast.success("Riesgo evaluado correctamente");
+      toast.success("Adherencia evaluada correctamente");
       queryClient.setQueryData(["riskLevel", estudianteId], data);
       queryClient.invalidateQueries({ queryKey: ["riskLevel", estudianteId] });
       queryClient.invalidateQueries({ queryKey: ["riskLevelHistory", estudianteId] });
     },
     onError: () => {
-      toast.error("Error al evaluar el riesgo");
+      toast.error("Error al evaluar la adherencia");
     },
   });
 
@@ -74,7 +74,7 @@ export function RiskLevelSection({ estudianteId }: Props) {
               <ShieldAlert className="h-5 w-5" />
             </div>
             <div>
-              <CardTitle className="text-lg">Nivel de Riesgo</CardTitle>
+              <CardTitle className="text-lg">Nivel de Adherencia</CardTitle>
               <p className="text-sm text-muted-foreground">
                 Prioriza la atención según el cumplimiento del estudiante.
               </p>
@@ -104,7 +104,7 @@ export function RiskLevelSection({ estudianteId }: Props) {
           </div>
         ) : isError || !risk ? (
           <div className="rounded-md border border-dashed p-4 text-center text-sm text-muted-foreground">
-            Aún no hay evaluación de riesgo. Pulsa "Evaluar ahora" para generar la primera.
+            Aún no hay evaluación de adherencia. Pulsa "Evaluar ahora" para generar la primera.
           </div>
         ) : (
           <div className="grid grid-cols-1 gap-4 md:grid-cols-3">
@@ -141,7 +141,7 @@ export function RiskLevelSection({ estudianteId }: Props) {
               ) : (
                 <ChevronDown className="h-4 w-4" />
               )}
-              Ver historial de riesgo
+              Ver historial de adherencia
             </Button>
           </CollapsibleTrigger>
           <CollapsibleContent className="mt-2">
