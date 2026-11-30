@@ -4,12 +4,12 @@ import { useQuery, useQueryClient } from "@tanstack/react-query";
 import { authService } from "@/services/authService";
 import { cn } from "@/lib/utils";
 import { Button } from "@/components/ui/button";
-import { Home, CheckCircle2, Calendar, ClipboardList, LogOut, FileText, BarChart2, Moon, Sun, ShieldCheck, Loader2 } from "lucide-react";
 import { useDarkMode } from "@/hooks/useDarkMode";
 import { NotificationBell } from "@/components/NotificationBell";
 import { AutorizacionMenorGate } from "@/components/consentimientos/AutorizacionMenorGate";
 import { estudianteMeService } from "@/services/estudianteMeService";
 import { autorizacionMenorService } from "@/services/autorizacionMenorService";
+import { Home, CheckCircle2, Calendar, ClipboardList, LogOut, FileText, BarChart2, Moon, Sun, ShieldCheck, Loader2, Route } from "lucide-react";
 
 const navItems = [
   { to: "/estudiante/home", label: "Inicio", icon: Home },
@@ -17,6 +17,7 @@ const navItems = [
   { to: "/estudiante/history", label: "Historial", icon: Calendar },
   { to: "/estudiante/plan", label: "Mi plan", icon: ClipboardList },
   { to: "/estudiante/progress-report", label: "Mi progreso", icon: BarChart2 },
+  { to: "/estudiante/derivaciones", label: "Derivaciones", icon: Route },
 ];
 
 export default function EstudianteLayout({ children }: { children: React.ReactNode }) {
@@ -141,7 +142,7 @@ export default function EstudianteLayout({ children }: { children: React.ReactNo
       {/* Bottom navigation */}
       {libre && (
         <nav id="estudiante-nav" className="fixed bottom-0 left-0 right-0 z-30 border-t bg-card shadow-lg">
-          <div className="grid grid-cols-5 max-w-2xl mx-auto">
+          <div className="grid grid-cols-6 max-w-2xl mx-auto">
             {navItems.map(({ to, label, icon: Icon }) => (
               <NavLink
                 key={to}
